@@ -25,7 +25,17 @@ Kombiniere die Angriffstaste mit einer Richtung oder lass den Stick in der Mitte
 
 Lokal könnt ihr euch eine Tastatur teilen. Ein einzelnes Gamepad steuert Spieler 2. Mit F11 wechselst du ins Vollbild.
 
+## Neu in 0.5.0
+
+- **Sprungtritt** gelingt mit Sprung und normalem Angriff zusammen. Nach einem schnellen Treffer kannst du früher nachsetzen. Den Dash bremst du mit der Gegenrichtung ab.
+- **Schild** kurz vor dem Treffer drücken, um perfekt zu blocken. In der Luft weichst du mit der Schildtaste einmal pro Flug aus. Drückst du sie nach einem Treffer kurz vor dem Aufprall, kannst du abrollen.
+- **Rückstoß** lässt sich leicht umlenken. Halte beim Treffer quer zur Flugrichtung.
+- **Training** bietet vier Reaktionen des Dummys. Im Pausenmenü stellst du Vorschaden, Abstand und Startposition ein. Mit R oder einem Klick auf den rechten Stick wiederholst du die Übung.
+- Unter **Effekte** kannst du Kampfgeräusche, Kamerastoß und Vibration einzeln abschalten. Das Spiel speichert deine Auswahl.
+
 ## Online mit Freunden
+
+Ab 0.5.0 zeigt das Spiel den Gästen ihre Bewegung und den Beginn von Angriffen direkt an. Der Host berechnet Treffer und Ergebnis für alle. Aktualisiert vor dem nächsten Kampf alle Rechner über den Launcher.
 
 Startet Steam mit jeweils einem eigenen Konto und verwendet dieselbe Spielversion. Wählt **Steam-Lobby** und dann **Lobby erstellen**. Ladet Freunde über Steam ein oder teilt die Lobby-ID. Wer sie bekommt, kopiert sie und wählt **Mit kopierter ID beitreten**. Alle wählen eine Figur und melden sich bereit. Danach startet der Host den Kampf.
 
